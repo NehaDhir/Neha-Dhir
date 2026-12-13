@@ -1,0 +1,96 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Stores a signed-in user's personalized calorie and nutrient goals, body metrics, and onboarding quiz completion.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "dailyCalorieGoal": { "type": "integer", "description": "Daily calorie budget in kcal (500 to 10000)." },
+        "proteinGoalG": { "type": "integer", "description": "Daily protein target in grams (20 to 500)." },
+        "fatGoalG": { "type": "integer", "description": "Daily fat target in grams (15 to 300)." },
+        "fiberGoalG": { "type": "integer", "description": "Daily fiber target in grams (10 to 120)." },
+        "carbsGoalG": { "type": "integer", "description": "Daily carbs target in grams (20 to 800)." },
+        "waterGoalCups": { "type": "integer", "description": "Daily hydration target in cups (4 to 24)." },
+        "goalType": { "type": "string", "enum": ["LOSE", "MAINTAIN", "GAIN", "BALANCE"] },
+        "activityLevel": { "type": "string", "enum": ["SEDENTARY", "LIGHT", "MODERATE", "ACTIVE"] },
+        "dietStyle": { "type": "string", "enum": ["BALANCED", "HIGH_PROTEIN", "HIGH_FIBER", "LOW_FAT"] },
+        "currentWeightKg": { "type": "number", "description": "Current weight in kg (25 to 350)." },
+        "targetWeightKg": { "type": "number", "description": "Target weight in kg (25 to 350)." },
+        "heightCm": { "type": "integer", "description": "Height in cm (100 to 250)." },
+        "age": { "type": "integer", "description": "Age in years (13 to 110)." },
+        "quizDone": { "type": "boolean", "description": "Whether the user completed the initial lifestyle quiz." },
+        "displayName": { "type": "string", "description": "Optional display name (max 80 characters)." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp via FieldValue.serverTimestamp()." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server timestamp via FieldValue.serverTimestamp()." }
+      },
+      "required": ["userId", "dailyCalorieGoal", "createdAt", "updatedAt"]
+    },
+    "MealEntry": {
+      "title": "MealEntry",
+      "description": "A logged food or meal item with Gemini-counted calories and core nutrients.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "name": { "type": "string", "description": "Meal name (1 to 100 chars)." },
+        "calories": { "type": "integer", "description": "Calories in kcal (1 to 10000)." },
+        "proteinG": { "type": "integer", "description": "Protein in grams (0 to 500)." },
+        "fatG": { "type": "integer", "description": "Fat in grams (0 to 500)." },
+        "fiberG": { "type": "integer", "description": "Fiber in grams (0 to 200)." },
+        "carbsG": { "type": "integer", "description": "Carbs in grams (0 to 1000)." },
+        "portion": { "type": "string", "description": "Optional serving size label (max 80 chars)." },
+        "category": { "type": "string", "enum": ["BREAKFAST", "LUNCH", "DINNER", "SNACK"] },
+        "dateKey": { "type": "string", "description": "Local calendar date in YYYY-MM-DD format." },
+        "note": { "type": "string", "description": "Optional breakdown or notes (max 200 chars)." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp via FieldValue.serverTimestamp()." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server timestamp via FieldValue.serverTimestamp()." }
+      },
+      "required": ["userId", "name", "calories", "category", "dateKey", "createdAt", "updatedAt"]
+    },
+    "DailyLog": {
+      "title": "DailyLog",
+      "description": "Per-day hydration and lifestyle log keyed by YYYY-MM-DD.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "dateKey": { "type": "string", "description": "Local calendar date in YYYY-MM-DD format." },
+        "waterCups": { "type": "integer", "description": "Water cups consumed today (0 to 30)." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp via FieldValue.serverTimestamp()." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server timestamp via FieldValue.serverTimestamp()." }
+      },
+      "required": ["userId", "dateKey", "waterCups", "createdAt", "updatedAt"]
+    },
+    "WeightEntry": {
+      "title": "WeightEntry",
+      "description": "A timestamped body-weight log entry for the Weight Tracker chart and history.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "weightKg": { "type": "number", "description": "Body weight in kilograms (25 to 350)." },
+        "dateKey": { "type": "string", "description": "Local calendar date in YYYY-MM-DD format." },
+        "note": { "type": "string", "description": "Optional note (max 140 characters)." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp via FieldValue.serverTimestamp()." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server timestamp via FieldValue.serverTimestamp()." }
+      },
+      "required": ["userId", "weightKg", "dateKey", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Per-user calorie/nutrient goals and quiz profile."
+    },
+    "/users/{userId}/meals/{mealId}": {
+      "schema": { "$ref": "#/entities/MealEntry" },
+      "description": "User-scoped logged meals with calories and macronutrients."
+    },
+    "/users/{userId}/dailyLogs/{dateKey}": {
+      "schema": { "$ref": "#/entities/DailyLog" },
+      "description": "User-scoped daily hydration logs keyed by YYYY-MM-DD."
+    },
+    "/users/{userId}/weightLogs/{entryId}": {
+      "schema": { "$ref": "#/entities/WeightEntry" },
+      "description": "User-scoped weight tracking history entries."
+    }
+  }
+}

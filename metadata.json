@@ -1,0 +1,6 @@
+{
+  "name": "BitePop",
+  "description": "A vibrant Gen-Z calorie, nutrient, water, and weight tracker with automatic Gemini AI meal counting, red/green calendars, and weekly reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

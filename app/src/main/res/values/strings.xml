@@ -1,0 +1,228 @@
+<resources>
+    <string name="app_name">BitePop</string>
+
+    <!-- Sign-in screen -->
+    <string name="auth_headline">Snap it. Eat it.\nOwn your glow-up.</string>
+    <string name="auth_subtitle">Zero calorie math — just drop what you ate or snap a pic. BitePop counts macros, tracks 2–3L water, and scores your week in red &amp; green.</string>
+    <string name="auth_cta_google">Continue with Google</string>
+    <string name="auth_signing_in">Logging you in…</string>
+    <string name="auth_checking_session">Checking your vibe…</string>
+    <string name="auth_hero_content_desc">Vibrant 3D pop-art illustration of avocado, strawberry, matcha smoothie, and sparkling water drops</string>
+    <string name="auth_error_no_activity">Unable to launch Google Sign-In right now.</string>
+    <string name="auth_error_missing_client_id">Google Sign-In configuration is unavailable.</string>
+    <string name="auth_error_unexpected_credential">Unexpected sign-in response. Please try again.</string>
+    <string name="auth_error_generic">Sign-in failed. Please try again.</string>
+
+    <!-- Navigation Drawer & Top Bar -->
+    <string name="nav_menu_desc">Open navigation menu</string>
+    <string name="nav_back_desc">Go back</string>
+    <string name="nav_drawer_title">BitePop</string>
+    <string name="nav_drawer_subtitle">Your Daily Glow-Up Hub</string>
+    <string name="nav_today_diary">Today\'s Feed</string>
+    <string name="nav_weekly_report">Weekly Vibe Report</string>
+    <string name="nav_weight_tracker">Weight Tracker</string>
+    <string name="nav_water_report">Hydration Report (2–3L)</string>
+    <string name="nav_monthly_calendar">Monthly Red/Green Map</string>
+    <string name="nav_daily_goals">Edit Daily Goals</string>
+    <string name="nav_retake_quiz">Goal Calculator Quiz</string>
+    <string name="nav_sign_out">Sign Out</string>
+
+    <!-- Home screen header & dates -->
+    <string name="home_today">Today</string>
+    <string name="home_yesterday">Yesterday</string>
+    <string name="home_open_calendar_desc">Open monthly calendar</string>
+    <string name="home_weekly_report_desc">Open weekly report</string>
+    <string name="home_streak_desc">Current logging streak</string>
+    <string name="home_jump_today">Jump to Today</string>
+
+    <!-- Calorie & Main Nutrients Summary Card -->
+    <string name="summary_calories_title">Daily Fuel Check</string>
+    <string name="summary_nutrients_title">Main Nutrients</string>
+    <string name="summary_food_label">Eaten</string>
+    <string name="summary_eaten_label">Eaten</string>
+    <string name="summary_goal_label">Goal</string>
+    <string name="summary_remaining_label">Left</string>
+    <string name="summary_over_label">Over</string>
+    <string name="summary_kcal_unit">kcal</string>
+    <string name="summary_under_budget">On Track</string>
+    <string name="summary_over_budget">Over Limit</string>
+    <string name="nutrient_protein">Protein</string>
+    <string name="nutrient_fat">Fat</string>
+    <string name="nutrient_fiber">Fiber</string>
+    <string name="nutrient_carbs">Carbs</string>
+
+    <!-- Water Tracker Card & Report -->
+    <string name="water_title">Hydration Era</string>
+    <string name="water_report_title">Hydration Report</string>
+    <string name="water_goal_banner_range">Sweet spot: 2.0–3.0 L daily</string>
+    <string name="water_decrease_desc">Remove 1 cup of water</string>
+    <string name="water_increase_desc">Add 1 cup of water</string>
+    <string name="water_add_cup">+250 ml</string>
+    <string name="water_add_bottle">+500 ml Bottle</string>
+    <string name="water_goal_completed">Hydration goal crushed!</string>
+    <string name="water_remaining_format">%1$.2f L left to crush %2$.1f L</string>
+    <string name="water_weekly_avg">Daily Avg</string>
+    <string name="water_days_met">Goal Days</string>
+    <string name="water_total_logged">Total Logged</string>
+    <string name="water_history_title">Daily Water Check-ins</string>
+    <string name="water_view_report">Full Report</string>
+
+    <!-- Weekly Review Banner & Screen -->
+    <string name="weekly_review_card_title">Weekly Vibe Check</string>
+    <string name="weekly_review_card_subtitle">See your red &amp; green calories, macros &amp; AI tips.</string>
+    <string name="weekly_review_view_cta">Peek</string>
+    <string name="weekly_report_title">Weekly Vibe Report</string>
+    <string name="weekly_tab_this_week">This week</string>
+    <string name="weekly_tab_last_week">Last week</string>
+    <string name="weekly_tab_weeks_ago">%1$d weeks ago</string>
+    <string name="weekly_under_budget_headline">%1$s kcal under budget</string>
+    <string name="weekly_over_budget_headline">%1$s kcal over budget</string>
+    <string name="weekly_days_tracked">%1$d of 7 days checked in</string>
+    <string name="weekly_calories_section">Calories Breakdown</string>
+    <string name="weekly_nutrients_section">Main Nutrients Score</string>
+    <string name="weekly_water_section">Hydration Check</string>
+    <string name="weekly_col_day">Day</string>
+    <string name="weekly_col_food">Food</string>
+    <string name="weekly_col_goal">Goal</string>
+    <string name="weekly_col_remaining">Left</string>
+    <string name="weekly_total_row">Total</string>
+    <string name="weekly_avg_row">Daily Avg</string>
+    <string name="weekly_vs_prev_week">vs last week</string>
+    <string name="weekly_status_on_track">Crushing It</string>
+    <string name="weekly_status_needs_focus">Level Up</string>
+    <string name="weekly_status_over_limit">Watch Out</string>
+    <string name="weekly_coach_title">AI Glow-Up Coach</string>
+    <string name="weekly_coach_cta">Drop My Weekly Tips</string>
+    <string name="weekly_coach_loading">Reading your week…</string>
+    <string name="weekly_coach_empty">Tap below for 3 punchy tips based on your real calories, protein, fat, fiber, and water.</string>
+
+    <!-- Monthly Calendar Sheet -->
+    <string name="calendar_prev_month_desc">Previous month</string>
+    <string name="calendar_next_month_desc">Next month</string>
+    <string name="calendar_close_desc">Close calendar</string>
+    <string name="calendar_avg_remaining">Avg left</string>
+    <string name="calendar_under_goal_legend">Green = On Track</string>
+    <string name="calendar_over_goal_legend">Red = Over Goal</string>
+    <string name="calendar_open_weight_tracker">Open Weight Tracker</string>
+
+    <!-- Weight Tracker Screen -->
+    <string name="weight_tracker_title">Weight Tracker</string>
+    <string name="weight_current_label">Current Weight</string>
+    <string name="weight_target_label">Target Weight</string>
+    <string name="weight_add_entry_desc">Log new weight</string>
+    <string name="weight_range_week">Week</string>
+    <string name="weight_range_month">Month</string>
+    <string name="weight_range_year">Year</string>
+    <string name="weight_range_all">All time</string>
+    <string name="weight_entries_title">Weight Entries</string>
+    <string name="weight_empty_entries">No weigh-ins yet! Tap + above to log your starting point.</string>
+    <string name="weight_dialog_log_title">Log Weight</string>
+    <string name="weight_dialog_target_title">Update Target Weight</string>
+    <string name="weight_field_kg">Weight (kg)</string>
+    <string name="weight_field_note">Note (optional, e.g. Morning)</string>
+    <string name="weight_save_cta">Save</string>
+    <string name="weight_delete_desc">Delete weight entry</string>
+    <string name="weight_validation_range">Enter weight between 25 and 350 kg.</string>
+    <string name="snackbar_weight_logged">Weigh-in saved: %1$.1f kg</string>
+    <string name="snackbar_target_weight_updated">Goal weight updated to %1$.1f kg</string>
+    <string name="snackbar_weight_deleted">Weight entry removed</string>
+
+    <!-- Onboarding Lifestyle Quiz -->
+    <string name="quiz_next">Next</string>
+    <string name="quiz_finish">Let\'s Go!</string>
+    <string name="quiz_step_goal_title">What\'s your main goal?</string>
+    <string name="quiz_goal_lose">Lose Weight</string>
+    <string name="quiz_goal_maintain">Maintain Weight</string>
+    <string name="quiz_goal_gain">Gain Weight</string>
+    <string name="quiz_goal_balance">Balanced Glow-Up Lifestyle</string>
+    <string name="quiz_step_gender_title">What\'s your gender?</string>
+    <string name="quiz_gender_male">Male</string>
+    <string name="quiz_gender_female">Female</string>
+    <string name="quiz_gender_other">Prefer not to say</string>
+    <string name="quiz_step_age_title">How old are you?</string>
+    <string name="quiz_step_height_title">How tall are you?</string>
+    <string name="quiz_step_weight_title">What\'s your current weight?</string>
+    <string name="quiz_step_target_weight_title">What\'s your dream target weight?</string>
+    <string name="quiz_recommended_weight">Healthy range for your height: %1$d – %2$d kg</string>
+    <string name="quiz_step_pace_lose_title">Pick your weekly pace</string>
+    <string name="quiz_step_pace_gain_title">Pick your weekly gain pace</string>
+    <string name="quiz_reach_goal_by">Target date: %1$s</string>
+    <string name="quiz_pace_mild">Chill (0.25 kg / week)</string>
+    <string name="quiz_pace_steady">Steady (0.5 kg / week)</string>
+    <string name="quiz_pace_fast">Focused (0.75 kg / week)</string>
+    <string name="quiz_pace_intense">Turbo (1.0 kg / week)</string>
+    <string name="quiz_step_activity_title">How active is your daily vibe?</string>
+    <string name="quiz_activity_sedentary">Chill / Desk Mode</string>
+    <string name="quiz_activity_sedentary_desc">Mostly seated, light daily steps</string>
+    <string name="quiz_activity_light">Lightly Active</string>
+    <string name="quiz_activity_light_desc">Walks or workouts 1–3 days/week</string>
+    <string name="quiz_activity_moderate">Moderately Active</string>
+    <string name="quiz_activity_moderate_desc">Gym, sports, or cardio 3–5 days/week</string>
+    <string name="quiz_activity_active">High Energy</string>
+    <string name="quiz_activity_active_desc">Daily intense training or active job</string>
+    <string name="quiz_step_diet_title">Pick your nutrition focus</string>
+    <string name="quiz_diet_balanced">Balanced Everyday</string>
+    <string name="quiz_diet_balanced_desc">Smart mix of protein, healthy fats, fiber &amp; carbs</string>
+    <string name="quiz_diet_protein">High Protein</string>
+    <string name="quiz_diet_protein_desc">Extra protein for strength &amp; staying full</string>
+    <string name="quiz_diet_fiber">High Fiber &amp; Gut Glow</string>
+    <string name="quiz_diet_fiber_desc">Fresh plant-forward fiber boost every day</string>
+    <string name="quiz_diet_low_fat">Light &amp; Clean</string>
+    <string name="quiz_diet_low_fat_desc">Lower fat limit with crisp calorie balance</string>
+    <string name="quiz_result_title">Your daily BitePop plan</string>
+    <string name="quiz_result_subtitle">Custom targets for Calories, Protein, Fat, Fiber, Carbs, and 2–3L Hydration.</string>
+    <string name="quiz_saving">Locking in your plan…</string>
+
+    <!-- Daily Goals Editor Screen -->
+    <string name="daily_goals_title">Daily Goals</string>
+    <string name="daily_goals_use_calculator">Recalculate with Lifestyle Quiz</string>
+    <string name="daily_goals_macros_section">Main Nutrient Targets</string>
+    <string name="daily_goals_hydration_section">Daily Water Target</string>
+    <string name="daily_goals_save">Save Goals</string>
+    <string name="daily_goals_saved">Daily goals locked in!</string>
+
+    <!-- Meal Categories & Grouped Cards -->
+    <string name="category_breakfast">Breakfast</string>
+    <string name="category_lunch">Lunch</string>
+    <string name="category_dinner">Dinner</string>
+    <string name="category_snack">Snacks</string>
+    <string name="meal_add_to_section_desc">Log meal to %1$s</string>
+    <string name="meal_edit_desc">Edit meal</string>
+    <string name="meal_delete_desc">Delete meal</string>
+
+    <!-- Add / Edit Meal Sheet & Sticky AI Bar -->
+    <string name="sheet_add_meal_title">AI Meal Drop</string>
+    <string name="sheet_edit_meal_title">Edit Meal</string>
+    <string name="field_category_label">Meal slot</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="ai_bar_placeholder">What did you just eat?</string>
+    <string name="ai_input_placeholder">e.g. iced matcha latte, 2 eggs &amp; avo toast</string>
+    <string name="ai_input_label">Describe your food (AI counts everything!)</string>
+    <string name="ai_count_log_cta">Count &amp; Log</string>
+    <string name="ai_counting_progress">Calculating calories &amp; macros…</string>
+    <string name="ai_add_photo_desc">Attach a meal photo</string>
+    <string name="ai_add_photo_button">Add meal photo</string>
+    <string name="ai_change_photo_button">Swap photo</string>
+    <string name="ai_photo_attached_label">Meal snap attached</string>
+    <string name="ai_remove_photo_desc">Remove attached photo</string>
+    <string name="ai_category_auto">Auto</string>
+    <string name="ai_sheet_subtitle">Type what you ate or add a photo — Gemini auto-counts calories, protein, fat, fiber, and carbs.</string>
+    <string name="ai_edit_current_kcal">Current: %1$s kcal • P %2$dg • F %3$dg • Fiber %4$dg</string>
+    <string name="ai_recount_update_cta">Recount &amp; Update</string>
+    <string name="ai_keep_calories_cta">Save without recounting</string>
+    <string name="ai_validation_input_required">Tell us what you ate or add a food photo.</string>
+    <string name="ai_error_timeout">Estimation timed out. Please try again.</string>
+    <string name="ai_error_generic">Could not count calories right now. Try again!</string>
+    <string name="ai_error_photo_decode">Could not read that photo. Try another snap.</string>
+    <string name="ai_dismiss_error">Dismiss</string>
+
+    <!-- Feedback & Errors -->
+    <string name="error_load_meals">Could not load your feed. Tap retry.</string>
+    <string name="error_save_meal">Could not save meal. Please try again.</string>
+    <string name="error_delete_meal">Could not delete meal. Please try again.</string>
+    <string name="error_save_goal">Could not update daily goals. Please try again.</string>
+    <string name="action_retry">Retry</string>
+    <string name="snackbar_meal_added">Logged %1$s (%2$d kcal)</string>
+    <string name="snackbar_meal_updated">Updated %1$s</string>
+    <string name="snackbar_meal_deleted">Removed %1$s</string>
+</resources>
